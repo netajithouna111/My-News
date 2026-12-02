@@ -1,0 +1,6 @@
+{
+  "name": "Bullion & Block Macro Desk",
+  "description": "Real-time XAU/USD and Bitcoin macro intelligence desk with live RSS news wires, automated US economic calendar, actual vs forecast surprise calculator, AI predictions, conditional trading signals, and GitHub/Blogger export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
